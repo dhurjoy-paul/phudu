@@ -12,7 +12,7 @@ return (
         animate={{ filter: "blur(0)", opacity: 1, y: 0 }}
         transition={{ duration: 0.5, delay: 0.1 * index }}
         key={index}
-        className="text-5xl font-extrabold text-mainText inline-block mr-1.5"
+        className="text-[2rem] md:text-[2.5rem] lg:text-5xl font-extrabold text-mainText inline-block mr-1.5"
       >
         {word}
       </motion.p>

@@ -14,3 +14,11 @@
   --color-mainText: #0f0f0f;
   --color-bodyText: #141414;
 }
+
+.bg_gradient {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0),
+    rgb(255, 255, 255) 100%
+  );
+}
