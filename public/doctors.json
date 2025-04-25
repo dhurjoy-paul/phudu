@@ -1,0 +1,134 @@
+[
+  {
+    "image": "https://i.postimg.cc/kMyhJ0WW/doctor1.png",
+    "name": "Dr. Noor Uddin Tareq",
+    "education": "MBBS, FCPS (Medicine), MD (Cardiology), FSCAI (USA)",
+    "title": "Heart Specialist",
+    "experience": "15",
+    "registration_number": "BD-2005-1234",
+    "fee": "800",
+    "working_days": ["Saturday", "Monday", "Wednesday"],
+    "working_at": "Chattogram Medical College Hospital"
+  },
+  {
+    "image": "https://i.postimg.cc/Gps5b9jp/doctor2.png",
+    "name": "Dr. Shabnam Yasmin",
+    "education": "MBBS, FCPS (Gynecology), MS (Obstetrics)",
+    "title": "Gynecologist",
+    "experience": "12",
+    "registration_number": "BD-2007-5678",
+    "fee": "1000",
+    "working_days": ["Sunday", "Tuesday", "Thursday"],
+    "working_at": "Dhaka Medical College Hospital"
+  },
+  {
+    "image": "https://i.postimg.cc/J44YGpQv/doctor3.png",
+    "name": "Dr. Anisul Awal",
+    "education": "MBBS, MD (Cardiology)",
+    "title": "Heart Specialist",
+    "experience": "14",
+    "registration_number": "BD-2006-2345",
+    "fee": "900",
+    "working_days": ["Monday", "Wednesday"],
+    "working_at": "Square Hospital, Dhaka"
+  },
+  {
+    "image": "https://i.postimg.cc/3Jn6BsR3/doctor4.png",
+    "name": "Dr. Rehanna Parveen",
+    "education": "MBBS, FCPS (Dermatology), DDV",
+    "title": "Skin Specialist",
+    "experience": "10",
+    "registration_number": "BD-2010-3344",
+    "fee": "700",
+    "working_days": ["Tuesday", "Thursday"],
+    "working_at": "Popular Diagnostic Center, Dhanmondi"
+  },
+  {
+    "image": "https://i.postimg.cc/brL6mnqm/doctor5.png",
+    "name": "Dr. Iqbal Mahmud",
+    "education": "MBBS, FCPS (Medicine), MD (Cardiology)",
+    "title": "Cardiologist",
+    "experience": "17",
+    "registration_number": "BD-2004-9988",
+    "fee": "1000",
+    "working_days": ["Saturday", "Tuesday", "Thursday"],
+    "working_at": "United Hospital, Dhaka"
+  },
+  {
+    "image": "https://i.postimg.cc/wT6ZDq9W/doctor6.png",
+    "name": "Dr. Hasina Hossain",
+    "education": "MBBS, MS (ENT)",
+    "title": "ENT Specialist",
+    "experience": "11",
+    "registration_number": "BD-2011-4567",
+    "fee": "750",
+    "working_days": ["Sunday", "Tuesday", "Wednesday"],
+    "working_at": "Apollo Hospitals, Dhaka"
+  },
+  {
+    "image": "https://i.postimg.cc/NFQJ8Dvy/doctor7.png",
+    "name": "Dr. Amir Hossain",
+    "education": "MBBS, FCPS (Medicine), MD (Nephrology)",
+    "title": "Kidney Specialist",
+    "experience": "13",
+    "registration_number": "BD-2008-2233",
+    "fee": "900",
+    "working_days": ["Monday", "Thursday"],
+    "working_at": "Ibn Sina Hospital, Dhanmondi"
+  },
+  {
+    "image": "https://i.postimg.cc/YCPPcQYV/doctor8.png",
+    "name": "Dr. Tahmina Sultana",
+    "education": "MBBS, MD (Neurology)",
+    "title": "Neurologist",
+    "experience": "9",
+    "registration_number": "BD-2013-5544",
+    "fee": "950",
+    "working_days": ["Saturday", "Wednesday", "Thursday"],
+    "working_at": "National Institute of Neurosciences, Dhaka"
+  },
+  {
+    "image": "https://i.postimg.cc/wv8bMHWQ/doctor9.png",
+    "name": "Dr. Saidur Rahman",
+    "education": "MBBS, D-Card, DTCD",
+    "title": "Chest Specialist",
+    "experience": "16",
+    "registration_number": "BD-2005-6677",
+    "fee": "800",
+    "working_days": ["Sunday", "Tuesday", "Wednesday"],
+    "working_at": "Labaid Hospital, Dhaka"
+  },
+  {
+    "image": "https://i.postimg.cc/GmtfSX8G/doctor10.png",
+    "name": "Dr. Tania Rahman",
+    "education": "MBBS, FCPS (Pediatrics)",
+    "title": "Child Specialist",
+    "experience": "8",
+    "registration_number": "BD-2015-1122",
+    "fee": "700",
+    "working_days": ["Saturday", "Monday"],
+    "working_at": "Dhaka Shishu Hospital"
+  },
+  {
+    "image": "https://i.postimg.cc/KzPpgVwS/doctor11.png",
+    "name": "Dr. Mahbub Alam",
+    "education": "MBBS, MS (Orthopedics)",
+    "title": "Orthopedic Surgeon",
+    "experience": "18",
+    "registration_number": "BD-2003-7788",
+    "fee": "1200",
+    "working_days": ["Monday", "Wednesday", "Thursday"],
+    "working_at": "National Institute of Traumatology, Dhaka"
+  },
+  {
+    "image": "https://i.postimg.cc/bY04GDfD/doctor12.png",
+    "name": "Dr. Farzana Kabir",
+    "education": "MBBS, MS (Ophthalmology)",
+    "title": "Eye Specialist",
+    "experience": "10",
+    "registration_number": "BD-2012-6655",
+    "fee": "850",
+    "working_days": ["Sunday", "Tuesday", "Wednesday", "Thursday"],
+    "working_at": "Bangladesh Eye Hospital"
+  }
+]
