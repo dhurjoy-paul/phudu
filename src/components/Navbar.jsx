@@ -28,10 +28,10 @@ const Navbar = () => {
             </NavLink></li>
           </ul>
         </div>
-        <div className="navbar-end gap-4">
+        <div className="navbar-end gap-4 md:gap-0">
           <Button level="Emergency" />
-          <div className="dropdown dropdown-end">
-            <div tabIndex={0} role="button" className="cursor-pointer md:hidden">
+          <div className="dropdown dropdown-end md:hidden">
+            <div tabIndex={0} role="button" className="cursor-pointer ">
               <svg xmlns="http://www.w3.org/2000/svg" className="size-7 hover:text-brand hover:duration-200" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h8m-8 6h16" /></svg>
             </div>
             <ul

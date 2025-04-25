@@ -5,9 +5,9 @@ import Button from './ui/Button'
 
 const Banner = () => {
   return (
-    <div className='bg_gradient w-[92vw] md:w-[95vw] [1530px]:w-[1500px] h-auto mx-auto border-3 rounded-3xl px-4 py-12 md:px-10 md:py-14 lg:px-40 lg:py-16 mt-3 border-white flex justify-center items-center'>
+    <div className='bg_gradient w-[92vw] md:w-[95vw] 2xl:max-w-[1500px] h-auto mx-auto border-3 rounded-3xl px-4 py-12 md:px-10 md:py-14 lg:px-40 lg:py-16 mt-3 border-white flex justify-center items-center'>
       <div>
-        <h1 className="lg:w-[1000px] lg:mx-auto text-center leading-[1.3] text-[2rem] md:text-[2.5rem] lg:text-5xl font-extrabold text-mainText">Dependable Care, Backed by Trusted Professionals.</h1>
+        <h1 className="lg:w-[1000px] lg:mx-auto leading-[1.3] text-center text-[2rem] md:text-[2.5rem] lg:text-5xl font-extrabold text-mainText">Dependable Care, Backed by Trusted Professionals.</h1>
         <p className='lg:w-[930px] xl:w-[1000px] mx-auto mt-4 mb-6 font-medium text-mainText text-base text-center'>
           Our platform connects you with verified, experienced doctors across various specialties — all at your convenience. Whether it's a routine checkup or urgent consultation, book appointments in minutes and receive quality care you can trust.
         </p>
