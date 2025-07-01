@@ -10,13 +10,11 @@ const router = createBrowserRouter([
   {
     path: '/',
     Component: MainLayout,
-    errorElement: <ErrorPage />,
     children: [
       {
         path: '/',
         Component: Home,
-        hydrateFallbackElement: <p>Loading, please wait....</p>,
-        loader: () => fetch('../doctors.json'),
+        hydrateFallbackElement: <p>Loading, please wait....</p>
       },
       {
         path: '/bookings',
@@ -27,11 +25,15 @@ const router = createBrowserRouter([
         Component: Blogs,
       },
       {
-        path: '/doctor/:id',
+        path: '/doctor/:reg_no',
         Component: DoctorDetails,
       }
     ],
   },
+  {
+    path: '/*',
+    Component: ErrorPage
+  }
 ])
 
 export default router

@@ -1,4 +1,3 @@
-import React from 'react'
 import banner1 from '../assets/banner-img-1.png'
 import banner2 from '../assets/banner-img-2.png'
 import Button from './ui/Button'
