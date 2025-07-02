@@ -5,10 +5,11 @@
   --font-jakarta: "Plus Jakarta Sans", sans-serif;
   --font-rampart: "Rampart One", sans-serif;
   --font-zilla: "Zilla Slab Highlight", serif;
+  --font-manrope: "Manrope", sans-serif;
   --color-mainBG: #eeefee;
   --color-brand: #176ae5;
   --color-green: #09982f;
-  --color-warning: #ffa000;
+  --color-yellow: #ffa000;
   --color-red: rgb(255, 0, 0);
   --color-mainText: #0f0f0f;
   --color-bodyText: #141414;

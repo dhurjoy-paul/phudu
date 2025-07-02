@@ -4,12 +4,13 @@ const DrCard = ({ dr }) => {
   const { image, name, education, title, experience, reg_no, fee, working_days, working_at } = dr;
   return (
     <div className="bg-white flex flex-col gap-8 p-8 rounded-2xl">
-      <div className="avatar aspect-video  rounded-2xl">
+      {/* <div className="avatar aspect-video  rounded-2xl">
         <div className="mask w-full">
           <img className='rounded-2xl' src={image} />
         </div>
-      </div>
-      <div className="flex flex-col gap-3 ">
+      </div> */}
+      <img src={image} className="w-full h-48 object-cover rounded-lg" />
+      <div className="flex flex-col gap-3 w-full">
         <div className="flex gap-2 text-sm font-medium ">
           <span className="bg-green/10 text-success rounded-2xl px-2 py-1">Available</span>
           <span className="bg-brand/10 text-brand rounded-2xl px-2 py-1">{experience}+ Years Experience</span>

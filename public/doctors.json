@@ -1,105 +1,6 @@
 [
   {
-    "image": "https://i.postimg.cc/kMyhJ0WW/doctor1.png",
-    "name": "Dr. Noor Uddin Tareq",
-    "education": "MBBS, MD (Cardiology)",
-    "title": "Heart Specialist",
-    "experience": "15",
-    "reg_no": "BD-2005-1234",
-    "fee": "800",
-    "working_days": ["Saturday", "Monday", "Wednesday"],
-    "working_at": "Chattogram Medical College Hospital"
-  },
-  {
-    "image": "https://i.postimg.cc/Gps5b9jp/doctor2.png",
-    "name": "Dr. Shabnam Yasmin",
-    "education": "MBBS, FCPS (Gynecology)",
-    "title": "Gynecologist",
-    "experience": "12",
-    "reg_no": "BD-2007-5678",
-    "fee": "1000",
-    "working_days": ["Sunday", "Tuesday", "Thursday"],
-    "working_at": "Dhaka Medical College Hospital"
-  },
-  {
-    "image": "https://i.postimg.cc/J44YGpQv/doctor3.png",
-    "name": "Dr. Anisul Awal",
-    "education": "MBBS, MD (Cardiology)",
-    "title": "Heart Specialist",
-    "experience": "14",
-    "reg_no": "BD-2006-2345",
-    "fee": "900",
-    "working_days": ["Monday", "Wednesday"],
-    "working_at": "Square Hospital, Dhaka"
-  },
-  {
-    "image": "https://i.postimg.cc/3Jn6BsR3/doctor4.png",
-    "name": "Dr. Rehanna Parveen",
-    "education": "MBBS, FCPS (Dermatology), DDV",
-    "title": "Skin Specialist",
-    "experience": "10",
-    "reg_no": "BD-2010-3344",
-    "fee": "700",
-    "working_days": ["Tuesday", "Thursday"],
-    "working_at": "Popular Diagnostic Center, Dhanmondi"
-  },
-  {
-    "image": "https://i.postimg.cc/brL6mnqm/doctor5.png",
-    "name": "Dr. Iqbal Mahmud",
-    "education": "MBBS, MD (Cardiology)",
-    "title": "Cardiologist",
-    "experience": "17",
-    "reg_no": "BD-2004-9988",
-    "fee": "1000",
-    "working_days": ["Saturday", "Tuesday", "Thursday"],
-    "working_at": "United Hospital, Dhaka"
-  },
-  {
-    "image": "https://i.postimg.cc/wT6ZDq9W/doctor6.png",
-    "name": "Dr. Hasina Hossain",
-    "education": "MBBS, MS (ENT)",
-    "title": "ENT Specialist",
-    "experience": "11",
-    "reg_no": "BD-2011-4567",
-    "fee": "750",
-    "working_days": ["Sunday", "Tuesday", "Wednesday"],
-    "working_at": "Apollo Hospitals, Dhaka"
-  },
-  {
-    "image": "https://i.postimg.cc/NFQJ8Dvy/doctor7.png",
-    "name": "Dr. Amir Hossain",
-    "education": "MBBS, MD (Nephrology)",
-    "title": "Kidney Specialist",
-    "experience": "13",
-    "reg_no": "BD-2008-2233",
-    "fee": "900",
-    "working_days": ["Monday", "Thursday"],
-    "working_at": "Ibn Sina Hospital, Dhanmondi"
-  },
-  {
-    "image": "https://i.postimg.cc/YCPPcQYV/doctor8.png",
-    "name": "Dr. Tahmina Sultana",
-    "education": "MBBS, MD (Neurology)",
-    "title": "Neurologist",
-    "experience": "9",
-    "reg_no": "BD-2013-5544",
-    "fee": "950",
-    "working_days": ["Saturday", "Wednesday", "Thursday"],
-    "working_at": "National Institute of Neurosciences, Dhaka"
-  },
-  {
-    "image": "https://i.postimg.cc/wv8bMHWQ/doctor9.png",
-    "name": "Dr. Saidur Rahman",
-    "education": "MBBS, D-Card, DTCD",
-    "title": "Chest Specialist",
-    "experience": "16",
-    "reg_no": "BD-2005-6677",
-    "fee": "800",
-    "working_days": ["Sunday", "Tuesday", "Wednesday"],
-    "working_at": "Labaid Hospital, Dhaka"
-  },
-  {
-    "image": "https://i.postimg.cc/GmtfSX8G/doctor10.png",
+    "image": "https://i.ibb.co/8nd0BCDG/doctor10.jpg",
     "name": "Dr. Tania Rahman",
     "education": "MBBS, FCPS (Pediatrics)",
     "title": "Child Specialist",
@@ -107,10 +8,11 @@
     "reg_no": "BD-2015-1122",
     "fee": "700",
     "working_days": ["Saturday", "Monday"],
-    "working_at": "Dhaka Shishu Hospital"
+    "working_at": "Dhaka Shishu Hospital",
+    "description": "Dr. Tania Rahman is a dedicated pediatrician with 8 years of experience. She specializes in child growth and development, common pediatric illnesses, and preventive healthcare. Her warm approach ensures comfort for both children and their parents."
   },
   {
-    "image": "https://i.postimg.cc/KzPpgVwS/doctor11.png",
+    "image": "https://i.ibb.co/84Ys9Nz5/doctor11.jpg",
     "name": "Dr. Mahbub Alam",
     "education": "MBBS, MS (Orthopedics)",
     "title": "Orthopedic Surgeon",
@@ -118,10 +20,11 @@
     "reg_no": "BD-2003-7788",
     "fee": "1200",
     "working_days": ["Monday", "Wednesday", "Thursday"],
-    "working_at": "National Institute of Traumatology, Dhaka"
+    "working_at": "National Institute of Traumatology, Dhaka",
+    "description": "Dr. Mahbub Alam is a senior orthopedic surgeon with 18 years of experience in treating bone fractures, joint replacements, and spinal injuries. His surgical expertise and commitment to patient recovery make him a leader in orthopedic care."
   },
   {
-    "image": "https://i.postimg.cc/bY04GDfD/doctor12.png",
+    "image": "https://i.ibb.co/fGvGPPk3/doctor12.png",
     "name": "Dr. Farzana Kabir",
     "education": "MBBS, MS (Ophthalmology)",
     "title": "Eye Specialist",
@@ -129,6 +32,115 @@
     "reg_no": "BD-2012-6655",
     "fee": "850",
     "working_days": ["Sunday", "Tuesday", "Wednesday", "Thursday"],
-    "working_at": "Bangladesh Eye Hospital"
+    "working_at": "Bangladesh Eye Hospital",
+    "description": "Dr. Farzana Kabir is an accomplished eye specialist known for her proficiency in cataract surgery, glaucoma treatment, and vision correction procedures. She brings 10 years of experience with a strong focus on modern eye care solutions."
+  },
+  {
+    "image": "https://i.ibb.co/KcxzXwZC/doctor9.png",
+    "name": "Dr. Saidur Rahman",
+    "education": "MBBS, D-Card, DTCD",
+    "title": "Chest Specialist",
+    "experience": "16",
+    "reg_no": "BD-2005-6677",
+    "fee": "800",
+    "working_days": ["Sunday", "Tuesday", "Wednesday"],
+    "working_at": "Labaid Hospital, Dhaka",
+    "description": "Dr. Saidur Rahman is a chest and respiratory specialist with 16 years of experience treating asthma, COPD, tuberculosis, and other lung conditions. His holistic treatment methods and preventive care strategies are widely respected."
+  },
+  {
+    "image": "https://i.ibb.co/S7xP08VN/doctor8.png",
+    "name": "Dr. Tahmina Sultana",
+    "education": "MBBS, MD (Neurology)",
+    "title": "Neurologist",
+    "experience": "9",
+    "reg_no": "BD-2013-5544",
+    "fee": "950",
+    "working_days": ["Saturday", "Wednesday", "Thursday"],
+    "working_at": "National Institute of Neurosciences, Dhaka",
+    "description": "Dr. Tahmina Sultana is a neurologist with expertise in managing epilepsy, stroke, migraines, and neurodegenerative diseases. With 9 years of experience, she is committed to accurate diagnosis and personalized neurological care."
+  },
+  {
+    "image": "https://i.ibb.co/Q7HJ4Y5P/doctor7.jpg",
+    "name": "Dr. Amir Hossain",
+    "education": "MBBS, MD (Nephrology)",
+    "title": "Kidney Specialist",
+    "experience": "13",
+    "reg_no": "BD-2008-2233",
+    "fee": "900",
+    "working_days": ["Monday", "Thursday"],
+    "working_at": "Ibn Sina Hospital, Dhanmondi",
+    "description": "Dr. Amir Hossain is a specialist in nephrology with 13 years of experience in treating kidney diseases, hypertension, and dialysis management. He focuses on long-term renal health and lifestyle-based prevention."
+  },
+  {
+    "image": "https://i.ibb.co/qLDs68DY/doctor5.jpg",
+    "name": "Dr. Iqbal Mahmud",
+    "education": "MBBS, MD (Cardiology)",
+    "title": "Cardiologist",
+    "experience": "17",
+    "reg_no": "BD-2004-9988",
+    "fee": "1000",
+    "working_days": ["Saturday", "Tuesday", "Thursday"],
+    "working_at": "United Hospital, Dhaka",
+    "description": "Dr. Iqbal Mahmud is a senior cardiologist with 17 years of experience in heart disease diagnosis, ECG, and interventional procedures. He is highly regarded for his patient education and preventive cardiac care programs."
+  },
+  {
+    "image": "https://i.ibb.co/60Y3qgXJ/doctor6.png",
+    "name": "Dr. Hasina Hossain",
+    "education": "MBBS, MS (ENT)",
+    "title": "ENT Specialist",
+    "experience": "11",
+    "reg_no": "BD-2011-4567",
+    "fee": "750",
+    "working_days": ["Sunday", "Tuesday", "Wednesday"],
+    "working_at": "Apollo Hospitals, Dhaka",
+    "description": "Dr. Hasina Hossain is an ENT specialist with over 11 years of experience managing ear infections, nasal conditions, and throat disorders. Her expertise spans both surgical and non-surgical treatments."
+  },
+  {
+    "image": "https://i.ibb.co/qF5sn5GC/doctor4.png",
+    "name": "Dr. Rehanna Parveen",
+    "education": "MBBS, FCPS (Dermatology), DDV",
+    "title": "Skin Specialist",
+    "experience": "10",
+    "reg_no": "BD-2010-3344",
+    "fee": "700",
+    "working_days": ["Tuesday", "Thursday"],
+    "working_at": "Popular Diagnostic Center, Dhanmondi",
+    "description": "Dr. Rehanna Parveen is a dermatologist known for treating eczema, acne, fungal infections, and hair loss. With a decade of experience, she also provides cosmetic dermatology and skincare consultations."
+  },
+  {
+    "image": "https://i.ibb.co/8GrGvvn/doctor3.png",
+    "name": "Dr. Anisul Awal",
+    "education": "MBBS, MD (Cardiology)",
+    "title": "Heart Specialist",
+    "experience": "14",
+    "reg_no": "BD-2006-2345",
+    "fee": "900",
+    "working_days": ["Monday", "Wednesday"],
+    "working_at": "Square Hospital, Dhaka",
+    "description": "Dr. Anisul Awal is an experienced cardiologist who specializes in managing high blood pressure, arrhythmias, and heart failure. He has 14 years of experience offering both preventive and critical cardiac care."
+  },
+  {
+    "image": "https://i.ibb.co/xSV568sp/doctor2.png",
+    "name": "Dr. Shabnam Yasmin",
+    "education": "MBBS, FCPS (Gynecology)",
+    "title": "Gynecologist",
+    "experience": "12",
+    "reg_no": "BD-2007-5678",
+    "fee": "1000",
+    "working_days": ["Sunday", "Tuesday", "Thursday"],
+    "working_at": "Dhaka Medical College Hospital",
+    "description": "Dr. Shabnam Yasmin is a gynecologist with 12 years of experience in managing pregnancy, menstrual disorders, and reproductive health. She is also skilled in high-risk obstetrics and women’s wellness counseling."
+  },
+  {
+    "image": "https://i.ibb.co/TM5GT0df/doctor1.png",
+    "name": "Dr. Noor Uddin Tareq",
+    "education": "MBBS, MD (Cardiology)",
+    "title": "Heart Specialist",
+    "experience": "15",
+    "reg_no": "BD-2005-1234",
+    "fee": "800",
+    "working_days": ["Saturday", "Monday", "Wednesday"],
+    "working_at": "Chattogram Medical College Hospital",
+    "description": "Dr. Noor Uddin Tareq is a heart specialist with 15 years of clinical experience. He focuses on managing cardiovascular disease, lifestyle interventions, and promoting heart health awareness across communities."
   }
 ]

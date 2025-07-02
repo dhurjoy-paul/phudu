@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { useParams } from "react-router";
+import { Link, useParams } from "react-router";
 
 const DoctorDetails = () => {
   const { reg_no } = useParams();
@@ -27,63 +27,71 @@ const DoctorDetails = () => {
   }
 
   return (
-    <section className=" rounded-2xl max-w-7xl mx-auto px-4 md:px-6 py-10">
+    <section className="rounded-2xl max-w-7xl mx-auto px-4 xl:px-0 md:px-6 pt-10 pb-20">
       {/* Header */}
       <div className="bg-white text-center mb-10 p-12 px-10 md:px-12 rounded-3xl">
         <h2 className="text-3xl font-extrabold text-bodyText">Doctor’s Profile Details</h2>
         <p className="text-bodyText/70 font-medium max-w-4xl mx-auto mt-4">
-          Lorem ipsum dolor sit amet consectetur. Sit enim blandit orci tortor amet ut. Suscipit sed est fermentum magna. Quis vitae tempus facilisis turpis imperdiet mattis donec dignissim volutpat.
+          {doctor.description}
         </p>
       </div>
 
       {/* Doctor Card */}
-      <div className="bg-white p-8 md:flex gap-6 items-center rounded-3xl">
+      <div className="bg-white p-8 sm:p-14 md:p-8 lg:p-14 md:flex gap-14 md:gap-8 lg:gap-14 items-center rounded-3xl">
         {/* Doctor Image */}
         <div className="w-full md:w-[335px] shrink-0">
           <img src={doctor.image} alt={doctor.name} className="w-full h-[383px] object-cover rounded-xl" />
         </div>
 
         {/* Doctor Info */}
-        <div className="flex-1 mt-6 md:mt-0 space-y-2">
-          <h3 className="text-2xl font-semibold text-[var(--color-mainText)]">{doctor.name}</h3>
-          <p className="text-sm text-gray-600">{doctor.education}</p>
-          <p className="text-sm text-gray-700">
-            Working at <span className="font-semibold">{doctor.working_at}</span>
+        <div className="flex-1 mt-6 md:mt-0 space-y-4">
+          <h3 className="text-3xl font-extrabold text-mainText">{doctor.name}</h3>
+          <p className="text-lg font-medium text-mainText/60 -mt-2">{doctor.education}</p>
+          <p className="text-xl font-medium text-[#0F0F0F80] flex flex-col gap-1">
+            Working at <br /> <span className="text-mainText font-bold">{doctor.working_at}</span>
           </p>
-          <p className="text-sm text-gray-500">Reg No: {doctor.reg_no}</p>
-
-          <div className="flex flex-wrap items-center gap-2 mt-3">
-            <span className="font-semibold text-sm text-[var(--color-mainText)]">Availability</span>
+          <div className="space-y-2 my-6">
+            <hr className="border border-dashed border-mainText/15" />
+            <p className="text-mainText/70 font-medium text-lg flex gap-2 items-center">
+              <span className="size-5 flex justify-center items-center text-sm font-bold aspect-square rounded-full border-2 ml-1">R</span>
+              Reg No: {reg_no}
+            </p>
+            <hr className="border border-dashed border-mainText/15" />
+          </div>
+          <div className="flex flex-wrap items-center gap-4  mt-3">
+            <span className="font-bold text-mainText">Availability</span>
             {doctor.working_days.map(day => (
-              <span key={day} className="bg-gray-200 text-xs px-3 py-1 rounded-full">{day}</span>
+              <span key={day} className="bg-yellow/10 text-yellow font-medium text-sm px-3 py-1 rounded-full">{day}</span>
             ))}
           </div>
 
-          <p className="mt-2 text-sm">
-            <span className="font-semibold">Consultation Fee:</span>{" "}
-            <span className="text-[var(--color-brand)] font-semibold">৳ {doctor.fee}</span>{" "}
-            <span className="text-xs text-gray-500">(incl. VAT)</span>{" "}
-            <a href="#" className="text-[var(--color-brand)] underline text-xs">Per consultation</a>
+          <p className="mt-2 font-manrope font-medium">
+            <span className="font-extrabold text-bodyText">Consultation Fee: </span>
+            <span className="text-brand font-bold"> ৳ {doctor.fee}</span>{" "}
+            <span className="text-[#14141480]">(incl. VAT)</span>{" "}
+            <Link href="#" className="text-brand">per consultation</Link>
           </p>
         </div>
       </div>
 
       {/* Booking Section */}
-      <div className="bg-[#f8f8f8] mt-8 p-6 rounded-xl space-y-4">
-        <h4 className="text-xl font-semibold text-[var(--color-mainText)]">Book an Appointment</h4>
+      <div className="bg-white rounded-3xl mt-8 p-8 space-y-4">
+        <h4 className="text-2xl font-extrabold text-mainText text-center">Book an Appointment</h4>
+        <hr className="border border-dashed border-mainText/15" />
 
         <div className="flex flex-wrap justify-between items-center gap-2">
-          <p className="text-sm font-medium text-gray-700">Availability</p>
-          <span className="bg-[var(--color-green)] text-white text-xs px-3 py-1 rounded-full">
+          <p className="text-lg font-bold text-mainText ml-1">Availability</p>
+          <span className="bg-green/10 text-green text-sm font-medium px-3 py-1 rounded-full mr-1">
             Doctor Available Today
           </span>
         </div>
+        <hr className="border border-mainText/5" />
 
-        <p className="bg-[var(--color-warning)] text-white text-xs rounded-lg p-2">
-          ⚠️ Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.
+        <p className="flex items-center gap-3 w-fit bg-yellow/10 text-yellow font-medium font-manrope rounded-3xl md:rounded-full pl-4 pr-2 lg:pr-4 py-2">
+          <span className="size-5 flex justify-center items-center text-sm font-bold aspect-square rounded-full border-2">!</span> Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.
         </p>
 
-        <button className="btn bg-[var(--color-brand)] text-white w-full hover:bg-blue-600 transition-all">
+        <button className="text-xl font-bold btn py-6 rounded-full w-full bg-brand text-white hover:bg-blue-600 transition-all mt-6 mb-4">
           Book Appointment Now
         </button>
       </div>
