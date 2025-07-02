@@ -1,10 +1,26 @@
 import { useEffect, useState } from "react";
-import { Link, useParams } from "react-router";
+import { Link, useNavigate, useParams } from "react-router";
+import { toast } from "react-toastify";
 
 const DoctorDetails = () => {
+  const navigate = useNavigate();
   const { reg_no } = useParams();
   const [doctor, setDoctor] = useState(null);
   const [loading, setLoading] = useState(true);
+
+  const handleBooking = () => {
+    const existing = JSON.parse(localStorage.getItem("appointments")) || [];
+    const alreadyBooked = existing.find(item => item.reg_no === doctor.reg_no);
+
+    if (!alreadyBooked) {
+      localStorage.setItem("appointments", JSON.stringify([...existing, doctor]));
+      toast.success("Appointment booked successfully!");
+
+      navigate("/bookings");
+    } else {
+      toast.warn("You already booked this doctor.");
+    }
+  };
 
   useEffect(() => {
     fetch("/doctors.json")
@@ -105,9 +121,11 @@ const DoctorDetails = () => {
           <span className="size-5 flex justify-center items-center text-sm font-bold aspect-square rounded-full border-2">!</span> Due to high patient volume, we are currently accepting appointments for today only. We appreciate your understanding and cooperation.
         </p>
 
-        <button className="text-xl font-bold btn py-6 rounded-full w-full bg-brand text-white hover:bg-blue-600 transition-all mt-6 mb-4">
-          Book Appointment Now
-        </button>
+
+        <button onClick={handleBooking} className="text-xl font-bold btn py-6 rounded-full w-full bg-brand text-white hover:bg-blue-600 transition-all mt-6 mb-4"
+        > Book Appointment Now </button>
+
+
       </div>
     </section>
   );
