@@ -20,9 +20,23 @@ const DoctorDetails = () => {
 
   if (!doctor) {
     return (
-      <div className="text-center mt-10 text-red-500 text-xl">
-        No doctor found with registration: <span className="font-mono">{reg_no}</span>
-      </div>
+      <section className="max-w-7xl mx-auto min-h-[52vh] flex justify-center items-center px-6 xl:px-0">
+        <div className="w-full bg-white rounded-3xl min-h-fit p-8 space-y-4 text-center">
+          <h4 className="text-2xl font-extrabold text-mainText text-center">No Doctor Found!!</h4>
+          <hr className="border border-dashed border-mainText/15" />
+
+          <div className="text-center mt-10 text-red-500 text-xl">
+            No doctor found with <br />
+            <span className="text-mainText/70 font-bold text-lg">
+              Reg No: {reg_no}
+            </span>
+          </div>
+
+          <Link to={'/#listDr'} className="text-lg font-bold btn py-6 px-10 rounded-full bg-brand text-white hover:bg-blue-600 transition-all mt-6 mb-4">
+            View All Doctors
+          </Link>
+        </div>
+      </section>
     );
   }
 

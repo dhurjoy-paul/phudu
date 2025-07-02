@@ -15,7 +15,7 @@ const ListDr = () => {
   const visibleDoctors = showAll ? doctors : doctors.slice(0, 6);
 
   return (
-    <div className='bg-[var(--color-mainBG)]'>
+    <section id='listDr' className='bg-mainBG'>
       <div className='max-w-7xl w-full mx-auto flex flex-col items-center py-20 px-4'>
         <h2 className='text-center text-[1.7rem] md:text-[2.1rem] xl:text-[2.5rem] font-extrabold text-mainText'>
           Our Best Doctors
@@ -30,7 +30,7 @@ const ListDr = () => {
           <Button onClick={() => setShowAll(true)} level="View All Doctors" />
         )}
       </div>
-    </div>
+    </section>
   );
 };
 

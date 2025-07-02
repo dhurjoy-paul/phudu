@@ -7,7 +7,7 @@ const Navbar = () => {
       <div className="flex w-full items-center p-2 max-w-7xl mx-auto">
         <div className="navbar-start">
           <Link to='/' className="flex items-center gap-2 cursor-pointer group">
-            <img className='size-8 md:size-9 lg:size-10 ' src="logo.png" alt="Logo" />
+            <img className='size-8 md:size-9 lg:size-10' src="/logo.png" alt="Logo" />
             <span className='text-mainText text-[1.4rem] md:text-[1.625rem] lg:text-3xl font-extrabold group-hover:text-brand group-hover:duration-200 group-hover:ease-in'>Phudu</span>
           </Link>
         </div>

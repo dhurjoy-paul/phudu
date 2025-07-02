@@ -1,4 +1,3 @@
-import React from 'react'
 import { Link, NavLink } from 'react-router'
 import fbIcon from '../assets/facebook.png'
 import gitIcon from '../assets/github.png'
@@ -9,7 +8,7 @@ const Footer = () => {
   return (
     <div className='bg-white flex flex-col items-center justify-center pt-28 pb-20'>
       <Link to='/' className="flex items-center gap-2 cursor-pointer group">
-        <img className='size-8 md:size-9 lg:size-10 ' src="logo.png" alt="Logo" />
+        <img className='size-8 md:size-9 lg:size-10 ' src="/logo.png" alt="Logo" />
         <span className='text-mainText text-[1.4rem] md:text-[1.625rem] lg:text-3xl font-extrabold group-hover:text-brand group-hover:duration-200 group-hover:ease-in'>Phudu</span>
       </Link>
       <div className='mt-4'>
