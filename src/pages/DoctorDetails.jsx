@@ -6,7 +6,7 @@ const DoctorDetails = () => {
   const navigate = useNavigate();
   const { reg_no } = useParams();
   const [doctor, setDoctor] = useState(null);
-  const [loading, setLoading] = useState(true);
+  // const [loading, setLoading] = useState(true);
 
   const handleBooking = () => {
     const existing = JSON.parse(localStorage.getItem("appointments")) || [];
@@ -34,11 +34,9 @@ const DoctorDetails = () => {
       .then(data => {
         const found = data.find(doc => doc.reg_no === reg_no);
         setDoctor(found || null);
-        setLoading(false);
+        // setLoading(false);
       });
   }, [reg_no]);
-
-  if (loading) return <p className="text-center mt-10">Loading...</p>;
 
   if (!doctor) {
     return (

@@ -3,7 +3,6 @@ import Navbar from '../components/Navbar'
 
 const ErrorPage = () => {
   const error = useRouteError()
-  // console.log(error?.error?.message)
   return (
     <>
       <Navbar />

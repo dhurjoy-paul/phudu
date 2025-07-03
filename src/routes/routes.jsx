@@ -13,8 +13,7 @@ const router = createBrowserRouter([
     children: [
       {
         path: '/',
-        Component: Home,
-        hydrateFallbackElement: <p>Loading, please wait....</p>
+        Component: Home
       },
       {
         path: '/bookings',
