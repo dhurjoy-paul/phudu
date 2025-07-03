@@ -1,6 +1,6 @@
 # 🏥 Phudu — Doctor Appointment Booking Platform
 
-**Live Site:** [Click Here to Visit](https://your-live-site-link.com)
+**Live Site:** [Click Here to Visit](https://dpn-ph-assign-08.surge.sh)
 
 Phudu is a responsive and user-friendly web application built with React that enables users to explore qualified doctors, view their profiles, and book appointments online. It is designed with a clean UI, dynamic routing, data persistence, and interactive features such as real-time booking management and visual charts.
 
