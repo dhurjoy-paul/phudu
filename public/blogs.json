@@ -1,27 +1,27 @@
 [
   {
     "question": "What is useState and how does it work in React?",
-    "answer": "useState is a React hook that allows functional components to hold and manage local state. It returns a state value and a function to update that value. When the state updates, the component re-renders.",
+    "answer": "useState is a React hook (functional component) that allows other functional components to hold and manage local state. It returns a state value and a function to update that value. When the state updates, the component re-renders. Simply where js variables are need, on react there have to use useState.",
     "added_on": "2025-06-12"
   },
   {
     "question": "What is the purpose of useEffect in React?",
-    "answer": "useEffect is used to run side effects in React components, such as fetching data, setting up event listeners, or interacting with the DOM. It runs after the render and supports dependency arrays.",
+    "answer": "useEffect is used to run side effects in React components, such as fetching data, setting up event listeners, or interacting with the DOM. It runs after the render and supports dependency arrays. If dependency array is empty then useEffect only work once on mount. If dependency array is non-empty, then for every single change of the dependencies useEffect will work again.",
     "added_on": "2025-06-13"
   },
   {
     "question": "What is a custom hook in React and when should you use one?",
-    "answer": "A custom hook is a reusable JavaScript function that starts with 'use' and uses other React hooks. It's helpful for sharing logic like fetching, localStorage, or forms across components.",
+    "answer": "A custom hook is a reusable JavaScript function that must be starts with 'use' and uses other React hooks. It becomes handy when have to repeat some code function several times, that time making a custom hook is blessings.",
     "added_on": "2025-06-14"
   },
   {
     "question": "Difference between controlled and uncontrolled components? Which one is better?",
-    "answer": "Controlled components have their value managed by React state. Uncontrolled components rely on refs and the DOM. Controlled is better in most cases because it's predictable and easier to validate.",
+    "answer": "Controlled components is better in most cases because it's easier to validate. Controlled components have their value managed by React state and uncontrolled components rely on refs and the DOM.",
     "added_on": "2025-06-15"
   },
   {
     "question": "Tell us something about useFormStatus()",
-    "answer": "useFormStatus is a React 18 hook used in server components to check if a form is being submitted. It helps to disable buttons or show spinners during form submissions in frameworks like Next.js.",
+    "answer": "useFormStatus is a Hook that gives status information of the last form submission. The useFormStatus Hook only returns status information for a parent <form> and not for any <form> rendered in the same component calling the Hook, or child components. Instead must call useFormStatus from inside a component that is located inside <form>.",
     "added_on": "2025-06-16"
   }
 ]
