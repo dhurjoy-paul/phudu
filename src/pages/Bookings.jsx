@@ -1,3 +1,4 @@
+import { CheckCircle } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Link } from "react-router";
 import { toast } from "react-toastify";
@@ -23,11 +24,16 @@ const Bookings = () => {
     setAppointments(stored);
   }, []);
 
-  const handleCancel = (reg_no) => {
+  const handleCancel = (reg_no, dr) => {
     const updated = appointments.filter(item => item.reg_no !== reg_no);
     localStorage.setItem("appointments", JSON.stringify(updated));
     setAppointments(updated);
-    toast.success("Appointment cancelled successfully.");
+
+    const ToastCancel = () => (
+      <span className='text-lg text-mainText/60 font-extrabold font-manrope'> <span className="text-sky-600">{dr}&apos;s</span> appointment cancelled.</span>
+    );
+
+    toast.info(<ToastCancel />);
   };
 
   const chartData = appointments.map(item => ({
@@ -40,7 +46,7 @@ const Bookings = () => {
       {appointments.length > 0 ? (
         <>
           {/* Chart Section */}
-          <div className="bg-white rounded-2xl pt-12 pr-8 pb-6 pl-3 mb-10">
+          <div className="bg-white rounded-2xl pt-12 pr-8 pb-6 pl-3 mb-25">
             <ResponsiveContainer width="100%" height={300}>
               <BarChart data={chartData} >
                 <XAxis dataKey="name" />
@@ -49,41 +55,35 @@ const Bookings = () => {
                 <Tooltip />
                 <Bar dataKey="fee" shape={<TriangleBar />}>
                   {chartData.map((entry, index) => (
-                    <Cell
-                      key={`cell-${index}`}
-                      fill={
-                        ['#176AE5', '#F6A609', '#13C2C2', '#FF7D50', '#176AE5', '#F6A609', '#13C2C2', '#FF7D50', '#176AE5', '#F6A609', '#13C2C2', '#FF7D50'][index % 7]
-                      }
-                    />
+                    <Cell key={`cell-${index}`}
+                      fill={['#176AE5', '#F6A609', '#13C2C2', '#FF7D50', '#176AE5', '#F6A609', '#13C2C2', '#FF7D50', '#176AE5', '#F6A609', '#13C2C2', '#FF7D50'][index % 7]} />
                   ))}
                 </Bar>
-
               </BarChart>
             </ResponsiveContainer>
           </div>
 
           {/* Appointments Section */}
-          <h2 className="text-2xl font-extrabold text-mainText text-center mb-4">My Today Appointments</h2>
-          <p className="text-center text-sm text-mainText/70 mb-8">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-mainText text-center mb-4">My Today Appointments</h2>
+          <p className="text-center text-mainText mb-8">
             Our platform connects you with verified, experienced doctors across various specialties — all at your convenience.
           </p>
 
           <div className="space-y-6">
             {appointments.map((doctor) => (
-              <div key={doctor.reg_no} className="bg-white p-6 rounded-2xl shadow flex flex-col sm:flex-row sm:justify-between sm:items-center gap-4">
-                <div>
-                  <h3 className="text-xl font-bold text-mainText">{doctor.name}</h3>
-                  <p className="text-mainText/70">{doctor.education}</p>
+              <div key={doctor.reg_no} className="bg-white p-8 rounded-2xl shadow flex flex-col gap-4">
+                <div className="flex flex-col sm:flex-row items-center justify-between gap-6 -mb-1 sm:mb-0 mx-2">
+                  <div>
+                    <h3 className="text-2xl font-bold text-mainText mb-1 text-center sm:text-left">{doctor.name}</h3>
+                    <p className="text-lg font-medium text-mainText/60 text-center">{doctor.education}</p>
+                  </div>
+                  <p className="font-medium text-mainText/60 text-center">Appointment Fee: {doctor.fee} Taka + VAT</p>
                 </div>
-                <div className="text-end">
-                  <p className="text-sm font-medium text-mainText/70 mb-2">Appointment Fee: {doctor.fee} Taka + Vat</p>
-                  <button
-                    onClick={() => handleCancel(doctor.reg_no)}
-                    className="btn border border-red-500 text-red-500 hover:bg-red-100 transition-all rounded-full"
-                  >
-                    Cancel Appointment
-                  </button>
-                </div>
+
+                <button onClick={() => handleCancel(doctor.reg_no, doctor.name)}
+                  className="btn border border-red-500 text-red-500 hover:bg-red-100 transition-all rounded-full" >
+                  Cancel Appointment
+                </button>
               </div>
             ))}
           </div>

@@ -22,3 +22,7 @@
     rgb(255, 255, 255) 100%
   );
 }
+
+.custom-toast {
+  @apply rounded-xl shadow-lg;
+}

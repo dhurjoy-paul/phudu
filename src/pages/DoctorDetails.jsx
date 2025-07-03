@@ -14,11 +14,17 @@ const DoctorDetails = () => {
 
     if (!alreadyBooked) {
       localStorage.setItem("appointments", JSON.stringify([...existing, doctor]));
-      toast.success("Appointment booked successfully!");
+      const ToastSuccess = () => (
+        <span className='text-lg text-mainText/60 font-extrabold font-manrope'> <span className="text-green-600">{doctor.name}&apos;s</span> appointment booked.</span>
+      );
+      toast.success(<ToastSuccess />);
 
       navigate("/bookings");
     } else {
-      toast.warn("You already booked this doctor.");
+      const ToastFailed = () => (
+        <span className='text-lg text-mainText/60 font-extrabold font-manrope'>You already booked <br /> <span className="text-sky-600">{doctor.name}</span> </span>
+      );
+      toast.info(<ToastFailed />);
     }
   };
 
